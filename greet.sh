@@ -1,6 +1,6 @@
 #!/bin/bash
 
-if [ $# -gt 0]; then
+if [ $# -gt 0 ]; then
 	NAME="$*"
 else
 	read -r -p "Enter your name: " NAME
