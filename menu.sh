@@ -6,4 +6,10 @@
 	echo "4) Exit"
 	read -r -p "Enter choice (1-4): " choice 
 
-echo "You chose: $choice"
+case "$choice" in
+1) date ;;
+2) pwd ;;
+3) who ;;
+4) exit 0 ;;
+*) echo "Invalid choice. Try again." ;;
+esac
